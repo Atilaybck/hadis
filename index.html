@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPSS Hadis - Kim 500 Milyar İster?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="stars-container"></div>
+    
+    <div class="app-container">
+        <header>
+            <div class="logo">KPSS HADİS</div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            <div class="score-container" id="scoreContainer">Soru: 1/10</div>
+        </header>
+
+        <main id="quizMain">
+            <div class="question-container" id="questionContainer">
+                <p id="questionText">Yükleniyor...</p>
+            </div>
+
+            <div class="options-grid" id="optionsGrid">
+                <!-- Seçenekler buraya JS ile eklenecek -->
+            </div>
+        </main>
+
+        <div id="resultOverlay" class="result-overlay hidden">
+            <div class="result-card">
+                <h2 id="resultTitle">Tebrikler!</h2>
+                <p id="resultText">Skorunuz: 0/10</p>
+                <button id="restartBtn" class="premium-btn">Tekrar Başla</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

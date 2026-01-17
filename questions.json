@@ -1,0 +1,62 @@
+[
+  {
+    "question": "Hadislerin Hz. Peygamber'den duyulduğu şekliyle, herhangi bir kelime değişikliği yapılmadan aktarılmasına ne ad verilir?",
+    "options": ["Rivayet bi'l-Lafz", "Rivayet bi'l-Ma'na", "Tedvin", "Tasnif", "Muvatta"],
+    "answer": "Rivayet bi'l-Lafz",
+    "explanation": "Rivayet bi'l-Lafz, hadisin lafızlarını koruyarak aktarmaktır."
+  },
+  {
+    "question": "Hadis ilmi terminolojisinde, bir hadisin senet (ravi zinciri) kısmına ne ad verilir?",
+    "options": ["Metin", "İsnad", "Ravi", "Mevzu", "Kütüb-i Sitte"],
+    "answer": "İsnad",
+    "explanation": "İsnad, hadisi rivayet eden kişilerin oluşturduğu zincirdir."
+  },
+  {
+    "question": "Hadislerin konu gözetmeksizin, sahabe isimlerine göre alfabetik veya fazilet sırasına göre düzenlendiği eser türü hangisidir?",
+    "options": ["Cami", "Sünen", "Müsned", "Musannef", "Cüz"],
+    "answer": "Müsned",
+    "explanation": "Müsnedler, hadisleri ravisine (sahabesine) göre sıralayan eserlerdir."
+  },
+  {
+    "question": "Hadislerin sistematik bir şekilde kitaplar ve bablar (konular) altında toplanması dönemine ne ad verilir?",
+    "options": ["Tesbit", "Tedvin", "Tasnif", "Hicret", "Fıkıh"],
+    "answer": "Tasnif",
+    "explanation": "Tasnif dönemi, hadislerin konularına göre tasnif edildiği dönemdir."
+  },
+  {
+    "question": "Kütüb-i Sitte içerisinde yer almayan müellif aşağıdakilerden hangisidir?",
+    "options": ["Buhari", "Müslim", "Ebu Davud", "İmam Malik", "Tirmizi"],
+    "answer": "İmam Malik",
+    "explanation": "İmam Malik'in Muvatta'sı Kütüb-i Sitte'nin bazı sayımlarına girse de, standart altılıda İmam Malik yer almaz (Buhari, Müslim, Ebu Davud, Tirmizi, Nesai, İbn Mace)."
+  },
+  {
+    "question": "Ravi zincirinde kopukluk bulunan hadislere genel olarak ne ad verilir?",
+    "options": ["Muttasıl", "Münkatı", "Sahih", "Hasan", "Müsned"],
+    "answer": "Münkatı",
+    "explanation": "Münkatı, senedinde kopukluk olan hadis türüdür."
+  },
+  {
+    "question": "Hz. Peygamber’in dış görünüşü ve ahlaki özelliklerini anlatan eser türüne ne ad verilir?",
+    "options": ["Siyer", "Megazi", "Şemail", "Menakıb", "Delail"],
+    "answer": "Şemail",
+    "explanation": "Şemail, Peygamberimizin fiziki ve ahlaki vasıflarını konu alır."
+  },
+  {
+    "question": "Bir ravinin, kendisinden daha sika (güvenilir) bir raviye muhalefet ederek rivayet ettiği hadise ne denir?",
+    "options": ["Mahfuz", "Şaz", "Münker", "Muallel", "Müdrec"],
+    "answer": "Şaz",
+    "explanation": "Şaz, sika bir ravinin daha sika ravilere aykırı rivayetidir."
+  },
+  {
+    "question": "Uydurma hadisler için kullanılan teknik terim hangisidir?",
+    "options": ["Zayıf", "Mevzu", "Muzdarip", "Maktub", "Mürsel"],
+    "answer": "Mevzu",
+    "explanation": "Mevzu, uydurma olduğu kesinleşmiş sözler için kullanılır."
+  },
+  {
+    "question": "Senedin başından (müelliften) bir veya birkaç ravinin düşürüldüğü hadis türü hangisidir?",
+    "options": ["Mürsel", "Muallak", "Mu'dal", "Münkatı", "Müdelles"],
+    "answer": "Muallak",
+    "explanation": "Muallak, senedin başından bir veya daha fazla ravinin hazfedildiği hadistir."
+  }
+]
